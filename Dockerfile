@@ -36,7 +36,7 @@ ENV CGO_ENABLED=0 GOOS=linux
 RUN go build -trimpath -mod=readonly -ldflags="-s -w" -o /out/treckrr ./cmd/treckrr
 
 # ---------- Runtime stage ----------
-FROM alpine:3.24@sha256:28bd5fe8b56d1bd048e5babf5b10710ebe0bae67db86916198a6eec434943f8b
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # Non-root user & CA certs (for completeness; app talks only to local DB).
 # postgresql16-client provides pg_dump/pg_restore for encrypted backups; the
